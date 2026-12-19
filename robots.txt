@@ -1,7 +1,6 @@
+# Preview edition. HTML uses noindex; allow crawlers to read that directive.
 User-agent: *
 Allow: /
-
-Sitemap: https://theliquidlounge.in/sitemap.xml
-
-# Disallow non-indexable configuration paths
+Disallow: /docs/
+Disallow: /scripts/
 Disallow: /config/

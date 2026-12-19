@@ -1,6 +1,12 @@
-# Changelog — The Liquid Lounge
+# Changelog — AFTER 6 (legacy history retained)
 
 All notable changes to this project will be documented here.
+
+## AFTER 6 UI V1 — 2026-12-19 (draft)
+- Native noir brand, compact responsive menu, search/toggles, accessible dialogs and reservation preview.
+- Preserved all 70 legacy menu records. 44 non-alcoholic/food cards visible; 26 alcohol entries held for approval.
+- Preview-safe business metadata and PWA cache migration. No live POS integration or deployment.
+- Historical entries below describe the previous brand, not current operating claims.
 
 ## [v7.0] - 2025-04-05
 ### Added
