@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "cocktails-01",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Classic Cocktails",
+    "name": "Whisky Sour",
+    "description": "Blended whisky, fresh lemon juice, sugar syrup, egg white foam",
+    "price": 220,
+    "diet": "review",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Best Seller"
+    ]
+  },
+  {
+    "id": "cocktails-02",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Classic Cocktails",
+    "name": "Mojito",
+    "description": "White rum, fresh mint, lime, soda water, sugar — Cuban classic",
+    "price": 200,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "cocktails-03",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Classic Cocktails",
+    "name": "Gin & Tonic",
+    "description": "London dry gin, premium tonic water, lime wedge, ice",
+    "price": 200,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "cocktails-04",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Classic Cocktails",
+    "name": "Screwdriver",
+    "description": "Vodka, fresh orange juice, ice — simple & refreshing",
+    "price": 180,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "cocktails-05",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Classic Cocktails",
+    "name": "Rum & Coke",
+    "description": "Old Monk / Bacardi with chilled Coca-Cola, lime",
+    "price": 160,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "cocktails-06",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Classic Cocktails",
+    "name": "Vodka Lime Soda",
+    "description": "Vodka, fresh lime juice, soda water — light & zesty",
+    "price": 170,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "cocktails-07",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Lounge Signatures",
+    "name": "Liquid Gold",
+    "description": "Blended whisky, honey syrup, lemon juice, ginger beer — house special",
+    "price": 280,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Signature"
+    ]
+  },
+  {
+    "id": "cocktails-08",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Lounge Signatures",
+    "name": "Midnight Mule",
+    "description": "Vodka, ginger beer, fresh lime, mint, crushed ice — bold & smooth",
+    "price": 260,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Signature"
+    ]
+  },
+  {
+    "id": "cocktails-09",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Lounge Signatures",
+    "name": "Lounge Sling",
+    "description": "Gin, cherry liqueur, pineapple juice, bitters — tropical & complex",
+    "price": 300,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "New"
+    ]
+  },
+  {
+    "id": "cocktails-10",
+    "sourceCategory": "cocktails",
+    "category": "cocktails",
+    "subcategory": "Lounge Signatures",
+    "name": "Masala Mary",
+    "description": "Vodka, tomato juice, green chilli, chaat masala — desi twist",
+    "price": 250,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "🌶 Spicy"
+    ]
+  },
+  {
+    "id": "cocktails-11",
+    "sourceCategory": "cocktails",
+    "category": "drinks",
+    "subcategory": "Mocktails — No Alcohol",
+    "name": "Virgin Mojito",
+    "description": "Fresh mint, lime, soda, sugar — classic mocktail, full flavor",
+    "price": 100,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "No Alcohol"
+    ]
+  },
+  {
+    "id": "cocktails-12",
+    "sourceCategory": "cocktails",
+    "category": "drinks",
+    "subcategory": "Mocktails — No Alcohol",
+    "name": "Mango Fizz",
+    "description": "Fresh mango pulp, lime, soda, chaat masala — summer special",
+    "price": 90,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "No Alcohol"
+    ]
+  },
+  {
+    "id": "cocktails-13",
+    "sourceCategory": "cocktails",
+    "category": "drinks",
+    "subcategory": "Mocktails — No Alcohol",
+    "name": "Shahi Lassi",
+    "description": "Thick curd, sugar, malai, elaichi — royal Punjabi style",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "No Alcohol"
+    ]
+  },
+  {
+    "id": "cocktails-14",
+    "sourceCategory": "cocktails",
+    "category": "drinks",
+    "subcategory": "Mocktails — No Alcohol",
+    "name": "Nimbu Pani Special",
+    "description": "Fresh lime, black salt, jeera, mint — desi cooler",
+    "price": 50,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "No Alcohol"
+    ]
+  },
+  {
+    "id": "spirits-01",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Whisky — 60ml Peg",
+    "name": "Royal Stag",
+    "description": "60ml peg · Smooth grain blend · Choice of mixer: soda / cola / water",
+    "price": 150,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "spirits-02",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Whisky — 60ml Peg",
+    "name": "Blenders Pride",
+    "description": "60ml peg · Prestige blend · Smooth Scottish malt & Indian grain",
+    "price": 200,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "spirits-03",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Whisky — 60ml Peg",
+    "name": "Officer's Choice",
+    "description": "60ml peg · Mild & smooth · India's classic everyday whisky",
+    "price": 130,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "spirits-04",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Whisky — 60ml Peg",
+    "name": "Johnnie Walker Black",
+    "description": "60ml peg · Aged 12 years Scotch whisky · Rich smoky character",
+    "price": 480,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Top Shelf"
+    ]
+  },
+  {
+    "id": "spirits-05",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Whisky — 60ml Peg",
+    "name": "Black Dog Triple Gold",
+    "description": "60ml peg · Triple wood matured Scotch · Smooth & complex",
+    "price": 350,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "spirits-06",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Whisky — 60ml Peg",
+    "name": "McDowell's No.1",
+    "description": "60ml peg · India's most popular whisky · Easy & light finish",
+    "price": 120,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "spirits-07",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Rum — 60ml Peg",
+    "name": "Old Monk Dark Rum",
+    "description": "60ml peg · India's iconic dark rum · Best with cola & lime",
+    "price": 130,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Classic"
+    ]
+  },
+  {
+    "id": "spirits-08",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Rum — 60ml Peg",
+    "name": "Bacardi White",
+    "description": "60ml peg · Light white rum · Perfect for mixed drinks & straight",
+    "price": 150,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "spirits-09",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Rum — 60ml Peg",
+    "name": "Magic Moments Rum",
+    "description": "60ml peg · Clean & smooth · Served with choice of mixer",
+    "price": 110,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "spirits-10",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Vodka — 60ml Peg",
+    "name": "Magic Moments Vodka",
+    "description": "60ml peg · Clean & pure · India's favourite vodka",
+    "price": 130,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "spirits-11",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Vodka — 60ml Peg",
+    "name": "Smirnoff",
+    "description": "60ml peg · Triple distilled · International premium vodka",
+    "price": 180,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Premium"
+    ]
+  },
+  {
+    "id": "spirits-12",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Beer — Chilled Bottle",
+    "name": "Kingfisher Premium",
+    "description": "650ml bottle · India's king of beers · Served ice cold",
+    "price": 130,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "spirits-13",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Beer — Chilled Bottle",
+    "name": "Kingfisher Strong",
+    "description": "650ml bottle · 8% ABV · Strong & full-bodied",
+    "price": 140,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "spirits-14",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Beer — Chilled Bottle",
+    "name": "Bira 91 White",
+    "description": "330ml · Craft wheat beer · Light, hazy, refreshing",
+    "price": 160,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Craft"
+    ]
+  },
+  {
+    "id": "spirits-15",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Beer — Chilled Bottle",
+    "name": "Tuborg Green",
+    "description": "650ml bottle · Danish lager · Crisp & smooth taste",
+    "price": 140,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "spirits-16",
+    "sourceCategory": "spirits",
+    "category": "spirits",
+    "subcategory": "Beer — Chilled Bottle",
+    "name": "Haywards 5000",
+    "description": "650ml bottle · Strong beer · Classic desi strong choice",
+    "price": 120,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": true,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "starters-01",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Non-Veg Starters",
+    "name": "Chicken Tikka",
+    "description": "Tandoor-marinated chicken thighs, mint chutney, onion rings (6 pcs)",
+    "price": 260,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Chef's Pick"
+    ]
+  },
+  {
+    "id": "starters-02",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Non-Veg Starters",
+    "name": "Chicken Lollipop",
+    "description": "Indo-Chinese style, deep fried, schezwan dip (6 pcs)",
+    "price": 240,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "🌶 Spicy"
+    ]
+  },
+  {
+    "id": "starters-03",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Non-Veg Starters",
+    "name": "Fish Fry",
+    "description": "Crispy spiced batter, rohu fish, green chutney, lemon",
+    "price": 280,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "starters-04",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Non-Veg Starters",
+    "name": "Keema Samosa",
+    "description": "Crispy samosa filled with spiced minced meat, tamarind chutney (4 pcs)",
+    "price": 160,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "starters-05",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Veg Starters",
+    "name": "Paneer Tikka",
+    "description": "Marinated cottage cheese, capsicum, onion, tandoor charred (6 pcs)",
+    "price": 220,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "starters-06",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Veg Starters",
+    "name": "Veg Samosa",
+    "description": "Crispy aloo-matar stuffed samosa, mint chutney (4 pcs)",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "starters-07",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Veg Starters",
+    "name": "Masala Peanuts",
+    "description": "Roasted peanuts, chilli, lime, chaat masala — perfect bar snack",
+    "price": 60,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "🌶 Spicy"
+    ]
+  },
+  {
+    "id": "starters-08",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Papad & Accompaniments",
+    "name": "Roasted Papad",
+    "description": "Plain / masala papad, roasted on flame — crispy & light (2 pcs)",
+    "price": 40,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "starters-09",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Papad & Accompaniments",
+    "name": "Fried Papad",
+    "description": "Deep fried urad papad, achaar & green chutney (2 pcs)",
+    "price": 50,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "starters-10",
+    "sourceCategory": "starters",
+    "category": "starters",
+    "subcategory": "Papad & Accompaniments",
+    "name": "Boiled Chana Chaat",
+    "description": "Kala chana, onion, tomato, green chilli, chaat masala, lime",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "bihari-01",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Litti Chokha — Bihar's Pride",
+    "name": "Litti Chokha (Pure Ghee)",
+    "description": "Sattu-stuffed wheat balls baked on coal, served with baingan & tamatar chokha, pure desi ghee — authentic style",
+    "price": 120,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "bihari-02",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Litti Chokha — Bihar's Pride",
+    "name": "Chicken Litti",
+    "description": "Coal-baked litti stuffed with spiced keema chicken, chokha & ghee drizzle",
+    "price": 160,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special",
+      "Best Seller"
+    ]
+  },
+  {
+    "id": "bihari-03",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Litti Chokha — Bihar's Pride",
+    "name": "Litti Half Plate",
+    "description": "4 littis with baingan chokha & ghee — light serving for one",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "bihari-04",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Litti Chokha — Bihar's Pride",
+    "name": "Litti Full Plate",
+    "description": "8 littis with baingan chokha, aloo chokha & extra ghee — full meal",
+    "price": 140,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "bihari-05",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Chaat Corner",
+    "name": "Boiled Chana Chaat",
+    "description": "Kala chana, onion, tomato, green chilli, imli chutney, chaat masala & lime",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "bihari-06",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Chaat Corner",
+    "name": "Aloo Chaat",
+    "description": "Crispy aloo, chutneys, sev, curd, chaat masala — street style",
+    "price": 90,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "bihari-07",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Chaat Corner",
+    "name": "Sattu Sharbat",
+    "description": "Roasted gram flour, lime, black salt, kala jeera — Bihar's energy drink",
+    "price": 50,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "bihari-08",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Chai & Maggie Corner",
+    "name": "Masala Chai",
+    "description": "Strong adrak-elaichi chai, freshly brewed — served in kullad",
+    "price": 30,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "House Chai"
+    ]
+  },
+  {
+    "id": "bihari-09",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Chai & Maggie Corner",
+    "name": "Plain Chai",
+    "description": "Simple milk tea, kadak & fresh — sabka wala chai",
+    "price": 20,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "bihari-10",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Chai & Maggie Corner",
+    "name": "Maggie Masala",
+    "description": "2-minute noodles, veggies, extra masala, topped with butter — late night favourite",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Late Night ⭐"
+    ]
+  },
+  {
+    "id": "bihari-11",
+    "sourceCategory": "bihari",
+    "category": "bihari",
+    "subcategory": "Chai & Maggie Corner",
+    "name": "Maggie Egg",
+    "description": "Masala Maggie topped with half-fry anda — full protein meal",
+    "price": 100,
+    "diet": "review",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "mains-01",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Non-Veg Mains",
+    "name": "Butter Chicken",
+    "description": "Slow-cooked chicken in rich tomato-butter gravy, served with 2 butter rotis",
+    "price": 280,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Signature"
+    ]
+  },
+  {
+    "id": "mains-02",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Non-Veg Mains",
+    "name": "Chicken Curry",
+    "description": "Desi-style chicken curry, masaledar gravy, 2 rotis / rice bowl",
+    "price": 220,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "mains-03",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Non-Veg Mains",
+    "name": "Egg Curry",
+    "description": "4 boiled eggs in spiced onion-tomato gravy, 2 rotis",
+    "price": 150,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "mains-04",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Non-Veg Mains",
+    "name": "Anda Bhurji Roti",
+    "description": "Spiced scrambled eggs with onion, tomato, green chilli, 2 rotis",
+    "price": 120,
+    "diet": "nonveg",
+    "legacyDiet": "nv",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "mains-05",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Veg Mains",
+    "name": "Dal Tadka",
+    "description": "Arhar dal with ghee tadka, jeera, hing, served with 2 rotis",
+    "price": 120,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "mains-06",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Veg Mains",
+    "name": "Paneer Masala",
+    "description": "Cottage cheese cubes in spiced onion-tomato gravy, 2 rotis",
+    "price": 200,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Chef's Pick"
+    ]
+  },
+  {
+    "id": "mains-07",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Veg Mains",
+    "name": "Aloo Sabji Roti",
+    "description": "Jeera aloo / aloo-tamatar sabji with 2 freshly made rotis",
+    "price": 100,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "mains-08",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Veg Mains",
+    "name": "Sattu Paratha",
+    "description": "Stuffed roasted sattu paratha, achaar, chokha & ghee — hearty Bihar meal",
+    "price": 120,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "mains-09",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Breads & Rice",
+    "name": "Plain Roti (2 pcs)",
+    "description": "Whole wheat roti, freshly rolled & cooked on tawa with light ghee",
+    "price": 30,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "mains-10",
+    "sourceCategory": "mains",
+    "category": "mains",
+    "subcategory": "Breads & Rice",
+    "name": "Steamed Rice",
+    "description": "Plain basmati rice, fluffy & fresh — pairs with any curry",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "sweets-01",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Bihar's Traditional Sweets",
+    "name": "Gulab Jamun (Bihar Style)",
+    "description": "Soft khoya gulab jamun in warm sugar syrup — homemade, extra juicy (2 pcs)",
+    "price": 80,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special",
+      "Must Try"
+    ]
+  },
+  {
+    "id": "sweets-02",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Bihar's Traditional Sweets",
+    "name": "Thekua",
+    "description": "Wheat & jaggery deep-fried sweet — Bihar's festive treat, crispy & aromatic",
+    "price": 60,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "sweets-03",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Bihar's Traditional Sweets",
+    "name": "Khaja",
+    "description": "Flaky layered sweet from Silao — sugar-soaked, melt in mouth (2 pcs)",
+    "price": 70,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "sweets-04",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Bihar's Traditional Sweets",
+    "name": "Malpua",
+    "description": "Deep-fried wheat pancake in sugar syrup, served with rabri",
+    "price": 100,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Bihar Special"
+    ]
+  },
+  {
+    "id": "sweets-05",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Custard & Cold Desserts",
+    "name": "Fruit Custard",
+    "description": "Chilled vanilla custard with seasonal fruits — light & creamy",
+    "price": 100,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Popular"
+    ]
+  },
+  {
+    "id": "sweets-06",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Custard & Cold Desserts",
+    "name": "Doodh Halwa",
+    "description": "Milk-reduced sooji halwa, elaichi, kaju & kismis",
+    "price": 90,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "sweets-07",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Custard & Cold Desserts",
+    "name": "Meetha Paan",
+    "description": "Betel leaf, gulkand, coconut, saunf & meetha masala — perfect ending",
+    "price": 30,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": false,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": []
+  },
+  {
+    "id": "sweets-08",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Salad & Fresh",
+    "name": "House Salad",
+    "description": "Cucumber, tomato, onion, carrot, green chilli, lime, chaat masala",
+    "price": 60,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Healthy"
+    ]
+  },
+  {
+    "id": "sweets-09",
+    "sourceCategory": "sweets",
+    "category": "sweets",
+    "subcategory": "Salad & Fresh",
+    "name": "Sprouts Salad Special",
+    "description": "Mixed sprouts, pomegranate, onion, chaat masala, lime — protein rich",
+    "price": 90,
+    "diet": "veg",
+    "legacyDiet": "veg",
+    "alcohol": false,
+    "legacyRoomService": true,
+    "approval": "legacy-unconfirmed",
+    "sourceBadges": [
+      "Healthy"
+    ]
+  }
+]

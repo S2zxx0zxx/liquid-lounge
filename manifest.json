@@ -1,50 +1,18 @@
 {
-  "name": "The Liquid Lounge",
-  "short_name": "Liquid Lounge",
-  "description": "Premium Bar & Dining — Crafted Cocktails, Great Food, DJ Nights. Reserve your table today.",
-  "start_url": "/?source=pwa",
+  "name": "AFTER 6 — Restaurant & Bar",
+  "short_name": "AFTER 6",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
-  "background_color": "#1a1208",
-  "theme_color": "#b8892a",
-  "orientation": "portrait-primary",
-  "scope": "/",
-  "lang": "en-IN",
-  "dir": "ltr",
-  "categories": ["food", "lifestyle", "entertainment"],
-  "screenshots": [
-    {
-      "src": "/preview.jpg",
-      "sizes": "1200x630",
-      "type": "image/jpeg",
-      "form_factor": "wide",
-      "label": "The Liquid Lounge — Fine Drinks & Dining"
-    }
-  ],
-  "shortcuts": [
-    {
-      "name": "Reserve a Table",
-      "short_name": "Reserve",
-      "description": "Book a table at The Liquid Lounge",
-      "url": "/#reservation",
-      "icons": [{ "src": "/assets/images/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
-    },
-    {
-      "name": "Our Menu",
-      "short_name": "Menu",
-      "description": "Explore our full food & drinks menu",
-      "url": "/#menu",
-      "icons": [{ "src": "/assets/images/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
-    },
-    {
-      "name": "Contact Us",
-      "short_name": "Contact",
-      "description": "Get in touch or find us",
-      "url": "/#contact",
-      "icons": [{ "src": "/assets/images/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
-    }
-  ],
+  "background_color": "#0a0908",
+  "theme_color": "#0a0908",
   "icons": [
-    { "src": "/assets/images/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    {
+      "src": "assets/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
