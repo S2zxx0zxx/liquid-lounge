@@ -1,4 +1,4 @@
-const CACHE="after6-ui-v1-cp009";
+const CACHE="after6-ui-v1-cp010";
 const CORE=["./","./index.html","./menu.html","./experience.html","./drinks.html","./gallery.html","./events.html","./reviews.html","./reservation.html","./contact.html","./faq.html","./assets/css/main.css","./assets/js/main.js","./config/app.js","./assets/images/logo.svg","./manifest.json",...Array.from({length:7},(_,i)=>"./assets/images/gallery-"+(i+1)+".webp")];
 const URLS=new Set(CORE.map(p=>new URL(p,self.registration.scope).href));
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
