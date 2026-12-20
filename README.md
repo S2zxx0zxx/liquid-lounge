@@ -1,7 +1,9 @@
 # AFTER 6 — Restaurant & Bar
-Public single-page website. Static HTML, CSS and vanilla JavaScript, existing GitHub Pages architecture. The separate After6.POS project owns all business operations and future integration.
 
-## Review
-Open index.html using a local static HTTP server. The website is in preview mode, no live transactions, tracking, booking, confirmed business details or alcohol promotions. The complete 70-card legacy inventory is in docs/after6/menu-inventory.json; 44 food/non-alcoholic records are rendered in the page, with 26 alcohol records retained offline for approval. Prices and dietary labels are preliminary. Archived gallery imagery is explicitly marked unverified and opt-in. No third-party UI code or paid dependencies copied; original native implementations use the visual concepts in the master plan. Existing MIT license remains unchanged.
+Owner-approved replacement website for the existing venue domain: https://theliquidlounge.in/. Responsive static HTML, CSS and JavaScript, with ten dedicated pages, a 60-item review menu, cinematic concept images and local-only reservation planning.
 
-See docs/after6/UI_MASTER_PLAN.md and docs/after6/CP-002.md. No merge or deployment until owner acceptance. Run node scripts/verify-ui.cjs for static checks. Browser/device and accessibility tests remain required.
+## Deploy
+`node scripts/verify-ui.cjs` validates source and assets; `node scripts/build-pages.cjs` stages the public website in `_site/`. The single GitHub Pages workflow deploys the staged artifact only on main. Development checkpoints and archived inventory are not public runtime content.
+
+## Scope
+Pre-opening information remains clearly marked: illustrations are concepts, prices and operating details require confirmation, bar catalogue is review-only, no live booking/order/payment. After6.POS is separate and unchanged. Pre-opening noindex retained until business launch is approved. MIT license preserved.
