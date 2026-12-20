@@ -1,5 +1,9 @@
 # AFTER 6 Changelog
 
+## Menu V2 FINAL — 2026-12-20
+- 56 cards, separate drinks categories, portion variants, prices and synced navigation. Bar and price approval pending. New dish photographs pending.
+
+
 ## Website release 1 — 2026-12-20
 - Owner-approved replacement of the former website with AFTER 6.
 - Ten dedicated pages, smart menu filters and 60 illustrated preview selections.

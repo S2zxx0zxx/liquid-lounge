@@ -1,0 +1,2 @@
+# CP-002 — Visit & journey visual update
+Approved original seven-cell sheet cropped individually with borders removed. 75,064 bytes total, 7 optimized WebP assets. Used on homepage and contact page with dark gradients, responsive horizontal journey cards and preserved text/icons/links. Arrival scenes are illustrative, not verified location imagery. No business details, menu prices, POS, production domain or main branch changes. Source asset checksums verified; browser visual comparison pending.
