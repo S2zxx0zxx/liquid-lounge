@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "explore-menu",
+    "path": "assets/images/home/explore-menu.webp",
+    "bytes": 12832,
+    "gitSha": "deee3274595d372eac42486acc7120da66d7f7f9",
+    "sha1": "277f1b51868735e530b9a1b269366d24d0f69ed8",
+    "width": 560,
+    "height": 420,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  },
+  {
+    "slug": "our-experience",
+    "path": "assets/images/home/our-experience.webp",
+    "bytes": 12378,
+    "gitSha": "c2a193909eeca31c9edcecf37fc7fee1e9b31a30",
+    "sha1": "6705dfaed258bba85e68345ebca65d63c4b344c4",
+    "width": 560,
+    "height": 420,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  },
+  {
+    "slug": "gallery",
+    "path": "assets/images/home/gallery.webp",
+    "bytes": 12870,
+    "gitSha": "43343edae9d55e8204a4bdc95b63c22e3e0e0721",
+    "sha1": "2c83c5c87b31dad8ac48dabfeff6a682bc80b3c8",
+    "width": 560,
+    "height": 420,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  },
+  {
+    "slug": "plan-visit",
+    "path": "assets/images/home/plan-visit.webp",
+    "bytes": 12794,
+    "gitSha": "ef541c25371681b823a16e789ba716bde97d0423",
+    "sha1": "cff5d6a1bfa78615526413fc0f86df47e71d4195",
+    "width": 560,
+    "height": 420,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  },
+  {
+    "slug": "regional-favourites",
+    "path": "assets/images/home/regional-favourites.webp",
+    "bytes": 12120,
+    "gitSha": "444047bf5db44909238bdfd4660ce415c2015404",
+    "sha1": "37f8334b96b3c9fd32805c9d94718536ebb31e62",
+    "width": 560,
+    "height": 420,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  },
+  {
+    "slug": "refresh-unwind",
+    "path": "assets/images/home/refresh-unwind.webp",
+    "bytes": 11704,
+    "gitSha": "4b2264d94050775934303d29e8c388dd571145d8",
+    "sha1": "ba09e828f5437d7ac5e933f64940fcddb433af52",
+    "width": 560,
+    "height": 420,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  },
+  {
+    "slug": "the-evening",
+    "path": "assets/images/home/the-evening.webp",
+    "bytes": 12336,
+    "gitSha": "bbcd741b0d30989e04638d705b9a2e573829994b",
+    "sha1": "3b6c626cce8fd6ec338303973df13350fe554eb4",
+    "width": 560,
+    "height": 420,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  },
+  {
+    "slug": "flavours-of-home",
+    "path": "assets/images/home/flavours-of-home.webp",
+    "bytes": 21422,
+    "gitSha": "93e0b378997384dea34d50d04a61924b63a49912",
+    "sha1": "95889919b212e89060a440858eafda8ef8edb149",
+    "width": 960,
+    "height": 480,
+    "provenance": "AI-generated concept imagery; not verified venue or dish photography"
+  }
+]

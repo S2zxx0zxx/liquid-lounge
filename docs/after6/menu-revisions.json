@@ -1,0 +1,138 @@
+{
+  "checkpoint": "CP-006",
+  "sourceInventory": "menu-inventory.json",
+  "ownerRemoved": [
+    {
+      "id": "starters-06",
+      "sourceCategory": "starters",
+      "category": "starters",
+      "subcategory": "Veg Starters",
+      "name": "Veg Samosa",
+      "description": "Crispy aloo-matar stuffed samosa, mint chutney (4 pcs)",
+      "price": 80,
+      "diet": "veg",
+      "legacyDiet": "veg",
+      "alcohol": false,
+      "legacyRoomService": true,
+      "approval": "legacy-unconfirmed",
+      "sourceBadges": [],
+      "status": "archived-owner-request"
+    },
+    {
+      "id": "mains-07",
+      "sourceCategory": "mains",
+      "category": "mains",
+      "subcategory": "Veg Mains",
+      "name": "Aloo Sabji Roti",
+      "description": "Jeera aloo / aloo-tamatar sabji with 2 freshly made rotis",
+      "price": 100,
+      "diet": "veg",
+      "legacyDiet": "veg",
+      "alcohol": false,
+      "legacyRoomService": true,
+      "approval": "legacy-unconfirmed",
+      "sourceBadges": [],
+      "status": "archived-owner-request"
+    },
+    {
+      "id": "sweets-02",
+      "sourceCategory": "sweets",
+      "category": "sweets",
+      "subcategory": "Bihar's Traditional Sweets",
+      "name": "Thekua",
+      "description": "Wheat & jaggery deep-fried sweet — Bihar's festive treat, crispy & aromatic",
+      "price": 60,
+      "diet": "veg",
+      "legacyDiet": "veg",
+      "alcohol": false,
+      "legacyRoomService": true,
+      "approval": "legacy-unconfirmed",
+      "sourceBadges": [
+        "Bihar Special"
+      ],
+      "status": "archived-owner-request"
+    },
+    {
+      "id": "sweets-03",
+      "sourceCategory": "sweets",
+      "category": "sweets",
+      "subcategory": "Bihar's Traditional Sweets",
+      "name": "Khaja",
+      "description": "Flaky layered sweet from Silao — sugar-soaked, melt in mouth (2 pcs)",
+      "price": 70,
+      "diet": "veg",
+      "legacyDiet": "veg",
+      "alcohol": false,
+      "legacyRoomService": true,
+      "approval": "legacy-unconfirmed",
+      "sourceBadges": [
+        "Bihar Special"
+      ],
+      "status": "archived-owner-request"
+    }
+  ],
+  "proposedReplacements": [
+    {
+      "replaces": "starters-06",
+      "id": "after6-starter-01",
+      "category": "starters",
+      "subcategory": "Veg Starters",
+      "name": "Crispy Corn",
+      "description": "Crispy golden corn tossed with chilli, herbs and house seasoning.",
+      "diet": "veg",
+      "price": null,
+      "alcohol": false,
+      "approval": "recipe-and-price-pending",
+      "status": "preview-proposed",
+      "descriptionStatus": "proposed",
+      "dietStatus": "recipe-verification-pending"
+    },
+    {
+      "replaces": "mains-07",
+      "id": "after6-main-01",
+      "category": "mains",
+      "subcategory": "Veg Mains",
+      "name": "Veg Fried Rice",
+      "description": "Wok-tossed rice with vegetables, spring onion and light seasoning.",
+      "diet": "veg",
+      "price": null,
+      "alcohol": false,
+      "approval": "recipe-and-price-pending",
+      "status": "preview-proposed",
+      "descriptionStatus": "proposed",
+      "dietStatus": "recipe-verification-pending"
+    },
+    {
+      "replaces": "sweets-02",
+      "id": "after6-dessert-01",
+      "category": "sweets",
+      "subcategory": "Contemporary Desserts",
+      "name": "Chocolate Brownie with Ice Cream",
+      "description": "Warm chocolate brownie served with vanilla ice cream.",
+      "diet": "review",
+      "price": null,
+      "alcohol": false,
+      "approval": "recipe-and-price-pending",
+      "status": "preview-proposed",
+      "descriptionStatus": "proposed",
+      "dietStatus": "recipe-verification-pending"
+    },
+    {
+      "replaces": "sweets-03",
+      "id": "after6-dessert-02",
+      "category": "sweets",
+      "subcategory": "Cold Desserts",
+      "name": "Kesar Kulfi",
+      "description": "Creamy saffron-flavoured traditional frozen dessert.",
+      "diet": "veg",
+      "price": null,
+      "alcohol": false,
+      "approval": "recipe-and-price-pending",
+      "status": "preview-proposed",
+      "descriptionStatus": "proposed",
+      "dietStatus": "recipe-verification-pending"
+    }
+  ],
+  "publicPreviewCount": 44,
+  "legacyInventoryPreserved": 70
+}
