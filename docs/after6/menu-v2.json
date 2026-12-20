@@ -1,0 +1,1175 @@
+{
+  "version": "2.0",
+  "status": "Approved menu plan; prices and licence provisional",
+  "categories": {
+    "starters": "Starters",
+    "mains": "Main Course",
+    "rice": "Rice",
+    "sides": "Breads & Sides",
+    "desserts": "Desserts",
+    "beverages": "Beverages",
+    "mocktails": "Mocktails",
+    "cocktails": "Cocktails",
+    "spirits": "Spirits",
+    "beer": "Beer",
+    "wine": "Wine",
+    "combos": "Food Combos"
+  },
+  "counts": {
+    "starters": 12,
+    "mains": 8,
+    "rice": 2,
+    "sides": 2,
+    "desserts": 2,
+    "beverages": 4,
+    "mocktails": 5,
+    "cocktails": 5,
+    "spirits": 6,
+    "beer": 2,
+    "wine": 2,
+    "combos": 6
+  },
+  "items": [
+    {
+      "id": "starters-07",
+      "category": "starters",
+      "name": "Masala Peanuts",
+      "diet": "veg",
+      "description": "Roasted peanuts, chilli and lime.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Small",
+          "price": 39,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 69,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/starters-07.webp"
+    },
+    {
+      "id": "papad",
+      "category": "starters",
+      "name": "Roasted / Fried Papad",
+      "diet": "veg",
+      "description": "Choose roasted or fried papad.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Roasted · Small",
+          "price": 29,
+          "diet": "veg"
+        },
+        {
+          "label": "Roasted · Large",
+          "price": 49,
+          "diet": "veg"
+        },
+        {
+          "label": "Fried · Small",
+          "price": 29,
+          "diet": "veg"
+        },
+        {
+          "label": "Fried · Large",
+          "price": 49,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/starters-08.webp"
+    },
+    {
+      "id": "starters-10",
+      "category": "starters",
+      "name": "Masala Chana Chaat",
+      "diet": "veg",
+      "description": "Kala chana, onion, tomato and lime.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Small",
+          "price": 49,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 79,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/starters-10.webp"
+    },
+    {
+      "id": "french-fries",
+      "category": "starters",
+      "name": "Classic French Fries",
+      "diet": "veg",
+      "description": "Crisp salted potato fries.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Small",
+          "price": 69,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 119,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "after6-starter-01",
+      "category": "starters",
+      "name": "Crispy Corn",
+      "diet": "veg",
+      "description": "Crispy corn with chilli seasoning.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Small",
+          "price": 79,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 139,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/after6-starter-01.webp"
+    },
+    {
+      "id": "chilli-potato",
+      "category": "starters",
+      "name": "Chilli Potato",
+      "diet": "veg",
+      "description": "Crispy potato in chilli sauce.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Small",
+          "price": 79,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 139,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "chilli-paneer",
+      "category": "starters",
+      "name": "Chilli Paneer",
+      "diet": "veg",
+      "description": "Paneer, peppers and chilli sauce.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Small",
+          "price": 109,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 189,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "chicken-pakora",
+      "category": "starters",
+      "name": "Chicken Pakora",
+      "diet": "nonveg",
+      "description": "Boneless chicken in spiced batter.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 89,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 159,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "desi-chicken-fry",
+      "category": "starters",
+      "name": "Desi Chicken Fry",
+      "diet": "nonveg",
+      "description": "Bone-in chicken with desi spices.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 99,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 179,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "starters-02",
+      "category": "starters",
+      "name": "Chicken Lollipop",
+      "diet": "nonveg",
+      "description": "Crisp chicken drumettes.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 109,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 199,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": "assets/images/menu/starters-02.webp"
+    },
+    {
+      "id": "starters-01",
+      "category": "starters",
+      "name": "Chicken Tikka",
+      "diet": "nonveg",
+      "description": "Marinated grilled chicken.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 119,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 219,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": "assets/images/menu/starters-01.webp"
+    },
+    {
+      "id": "chilli-chicken-dry",
+      "category": "starters",
+      "name": "Chilli Chicken Dry",
+      "diet": "nonveg",
+      "description": "Chicken, chilli and peppers.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 109,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 199,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "bihari-01",
+      "category": "mains",
+      "name": "Authentic Desi Ghee Litti Chokha",
+      "diet": "veg",
+      "description": "Sattu-stuffed roasted litti, chokha and pure desi ghee.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Half · 2 pieces",
+          "price": 79,
+          "diet": "veg"
+        },
+        {
+          "label": "Full · 4 pieces",
+          "price": 139,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/bihari-01.webp"
+    },
+    {
+      "id": "mains-08",
+      "category": "mains",
+      "name": "Sattu Paratha",
+      "diet": "veg",
+      "description": "Two sattu-stuffed parathas.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Regular · 2 pieces",
+          "price": 89,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-08.webp"
+    },
+    {
+      "id": "mains-05",
+      "category": "mains",
+      "name": "Dal Tadka",
+      "diet": "veg",
+      "description": "Lentils with ghee tempering.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 79,
+          "diet": "veg"
+        },
+        {
+          "label": "Full",
+          "price": 129,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-05.webp"
+    },
+    {
+      "id": "mains-06",
+      "category": "mains",
+      "name": "Paneer Masala",
+      "diet": "veg",
+      "description": "Paneer in onion-tomato gravy.",
+      "subcategory": "Veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 119,
+          "diet": "veg"
+        },
+        {
+          "label": "Full",
+          "price": 199,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-06.webp"
+    },
+    {
+      "id": "mains-02",
+      "category": "mains",
+      "name": "Desi Chicken Curry",
+      "diet": "nonveg",
+      "description": "Bone-in chicken in desi gravy.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 129,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 229,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-02.webp"
+    },
+    {
+      "id": "mains-01",
+      "category": "mains",
+      "name": "Butter Chicken",
+      "diet": "nonveg",
+      "description": "Chicken in tomato-butter gravy.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 149,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 269,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-01.webp"
+    },
+    {
+      "id": "mains-03",
+      "category": "mains",
+      "name": "Egg Curry",
+      "diet": "nonveg",
+      "description": "Eggs in spiced gravy.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 79,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 139,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-03.webp"
+    },
+    {
+      "id": "chilli-chicken-gravy",
+      "category": "mains",
+      "name": "Chilli Chicken Gravy",
+      "diet": "nonveg",
+      "description": "Chicken and peppers in chilli gravy.",
+      "subcategory": "Non-veg",
+      "variants": [
+        {
+          "label": "Half",
+          "price": 129,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Full",
+          "price": 229,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "fried-rice",
+      "category": "rice",
+      "name": "Fried Rice",
+      "diet": "mixed",
+      "description": "Choose veg, egg or chicken.",
+      "subcategory": "Rice",
+      "variants": [
+        {
+          "label": "Veg · Half",
+          "price": 69,
+          "diet": "veg"
+        },
+        {
+          "label": "Veg · Full",
+          "price": 119,
+          "diet": "veg"
+        },
+        {
+          "label": "Egg · Half",
+          "price": 89,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Egg · Full",
+          "price": 149,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Chicken · Half",
+          "price": 99,
+          "diet": "nonveg"
+        },
+        {
+          "label": "Chicken · Full",
+          "price": 169,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": "assets/images/menu/after6-main-01.webp"
+    },
+    {
+      "id": "rice",
+      "category": "rice",
+      "name": "Steamed / Jeera Rice",
+      "diet": "veg",
+      "description": "Choose steamed or cumin rice.",
+      "subcategory": "Rice",
+      "variants": [
+        {
+          "label": "Steamed · Half",
+          "price": 39,
+          "diet": "veg"
+        },
+        {
+          "label": "Steamed · Full",
+          "price": 69,
+          "diet": "veg"
+        },
+        {
+          "label": "Jeera · Half",
+          "price": 49,
+          "diet": "veg"
+        },
+        {
+          "label": "Jeera · Full",
+          "price": 89,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-10.webp"
+    },
+    {
+      "id": "roti",
+      "category": "sides",
+      "name": "Tawa Roti",
+      "diet": "veg",
+      "description": "Plain or butter roti.",
+      "subcategory": "Breads & Sides",
+      "variants": [
+        {
+          "label": "Plain · 1 piece",
+          "price": 10,
+          "diet": "veg"
+        },
+        {
+          "label": "Butter · 1 piece",
+          "price": 15,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/mains-09.webp"
+    },
+    {
+      "id": "sweets-08",
+      "category": "sides",
+      "name": "Fresh Green Salad",
+      "diet": "veg",
+      "description": "Fresh seasonal salad.",
+      "subcategory": "Breads & Sides",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 39,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/sweets-08.webp"
+    },
+    {
+      "id": "sweets-01",
+      "category": "desserts",
+      "name": "Gulab Jamun",
+      "diet": "veg",
+      "description": "Soft gulab jamun in syrup.",
+      "subcategory": "Desserts",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 49,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 89,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/sweets-01.webp"
+    },
+    {
+      "id": "sweets-05",
+      "category": "desserts",
+      "name": "Fruit Custard",
+      "diet": "veg",
+      "description": "Chilled custard and seasonal fruits.",
+      "subcategory": "Desserts",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 59,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 99,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/sweets-05.webp"
+    },
+    {
+      "id": "chai",
+      "category": "beverages",
+      "name": "Classic / Masala Chai",
+      "diet": "veg",
+      "description": "Fresh milk tea.",
+      "subcategory": "Beverages",
+      "variants": [
+        {
+          "label": "Classic",
+          "price": 19,
+          "diet": "veg"
+        },
+        {
+          "label": "Masala",
+          "price": 29,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/bihari-08.webp"
+    },
+    {
+      "id": "lime",
+      "category": "beverages",
+      "name": "Fresh Lime Water / Soda",
+      "diet": "veg",
+      "description": "Fresh lime, water or soda.",
+      "subcategory": "Beverages",
+      "variants": [
+        {
+          "label": "Water · Regular",
+          "price": 39,
+          "diet": "veg"
+        },
+        {
+          "label": "Water · Large",
+          "price": 59,
+          "diet": "veg"
+        },
+        {
+          "label": "Soda · Regular",
+          "price": 49,
+          "diet": "veg"
+        },
+        {
+          "label": "Soda · Large",
+          "price": 69,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/cocktails-14.webp"
+    },
+    {
+      "id": "soft-drinks",
+      "category": "beverages",
+      "name": "Soft Drinks",
+      "diet": "veg",
+      "description": "Sealed serving; pack and price pending.",
+      "subcategory": "Beverages",
+      "variants": [
+        {
+          "label": "Available pack",
+          "price": null,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "water",
+      "category": "beverages",
+      "name": "Packaged Drinking Water",
+      "diet": "veg",
+      "description": "Sealed bottle; size and price pending.",
+      "subcategory": "Beverages",
+      "variants": [
+        {
+          "label": "Available bottle",
+          "price": null,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "cocktails-11",
+      "category": "mocktails",
+      "name": "Virgin Mojito",
+      "diet": "veg",
+      "description": "Mint, lime and soda.",
+      "subcategory": "Mocktails",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 79,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 119,
+          "diet": "veg"
+        }
+      ],
+      "asset": "assets/images/menu/cocktails-11.webp"
+    },
+    {
+      "id": "virgin-blue-lagoon",
+      "category": "mocktails",
+      "name": "Virgin Blue Lagoon",
+      "diet": "veg",
+      "description": "Alcohol-free blue curaçao syrup and citrus.",
+      "subcategory": "Mocktails",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 89,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 129,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "kala-khatta",
+      "category": "mocktails",
+      "name": "Kala Khatta Fizz",
+      "diet": "veg",
+      "description": "Kala khatta syrup and soda.",
+      "subcategory": "Mocktails",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 69,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 109,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "green-apple",
+      "category": "mocktails",
+      "name": "Green Apple Fizz",
+      "diet": "veg",
+      "description": "Green apple syrup and soda.",
+      "subcategory": "Mocktails",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 89,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 129,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "masala-cola",
+      "category": "mocktails",
+      "name": "Masala Cola",
+      "diet": "veg",
+      "description": "Cola, lime and masala.",
+      "subcategory": "Mocktails",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 59,
+          "diet": "veg"
+        },
+        {
+          "label": "Large",
+          "price": 89,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "blue-lagoon",
+      "category": "cocktails",
+      "name": "Blue Lagoon",
+      "diet": "bar",
+      "description": "Vodka, blue curaçao and citrus.",
+      "subcategory": "Vodka",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 169,
+          "diet": "bar"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "cocktails-02",
+      "category": "cocktails",
+      "name": "Classic Mojito",
+      "diet": "bar",
+      "description": "White rum, mint and lime.",
+      "subcategory": "Rum",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 169,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/cocktails-02.webp"
+    },
+    {
+      "id": "cocktails-04",
+      "category": "cocktails",
+      "name": "Screwdriver",
+      "diet": "bar",
+      "description": "Vodka and orange juice.",
+      "subcategory": "Vodka",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 149,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/cocktails-04.webp"
+    },
+    {
+      "id": "cocktails-05",
+      "category": "cocktails",
+      "name": "Rum & Cola",
+      "diet": "bar",
+      "description": "Dark rum and cola.",
+      "subcategory": "Rum",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 139,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/cocktails-05.webp"
+    },
+    {
+      "id": "cocktails-06",
+      "category": "cocktails",
+      "name": "Vodka Lime Soda",
+      "diet": "bar",
+      "description": "Vodka, lime and soda.",
+      "subcategory": "Vodka",
+      "variants": [
+        {
+          "label": "Regular",
+          "price": 139,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/cocktails-06.webp"
+    },
+    {
+      "id": "spirits-06",
+      "category": "spirits",
+      "name": "McDowell's No.1",
+      "diet": "bar",
+      "description": "Whisky",
+      "subcategory": "Whisky",
+      "variants": [
+        {
+          "label": "30 ml",
+          "price": 65,
+          "diet": "bar"
+        },
+        {
+          "label": "60 ml",
+          "price": 125,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-06.webp"
+    },
+    {
+      "id": "spirits-01",
+      "category": "spirits",
+      "name": "Royal Stag",
+      "diet": "bar",
+      "description": "Whisky",
+      "subcategory": "Whisky",
+      "variants": [
+        {
+          "label": "30 ml",
+          "price": 79,
+          "diet": "bar"
+        },
+        {
+          "label": "60 ml",
+          "price": 149,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-01.webp"
+    },
+    {
+      "id": "spirits-02",
+      "category": "spirits",
+      "name": "Blenders Pride",
+      "diet": "bar",
+      "description": "Whisky",
+      "subcategory": "Whisky",
+      "variants": [
+        {
+          "label": "30 ml",
+          "price": 109,
+          "diet": "bar"
+        },
+        {
+          "label": "60 ml",
+          "price": 209,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-02.webp"
+    },
+    {
+      "id": "spirits-07",
+      "category": "spirits",
+      "name": "Old Monk",
+      "diet": "bar",
+      "description": "Rum",
+      "subcategory": "Rum",
+      "variants": [
+        {
+          "label": "30 ml",
+          "price": 69,
+          "diet": "bar"
+        },
+        {
+          "label": "60 ml",
+          "price": 129,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-07.webp"
+    },
+    {
+      "id": "spirits-08",
+      "category": "spirits",
+      "name": "Bacardi White",
+      "diet": "bar",
+      "description": "Rum",
+      "subcategory": "Rum",
+      "variants": [
+        {
+          "label": "30 ml",
+          "price": 89,
+          "diet": "bar"
+        },
+        {
+          "label": "60 ml",
+          "price": 169,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-08.webp"
+    },
+    {
+      "id": "spirits-10",
+      "category": "spirits",
+      "name": "Magic Moments Vodka",
+      "diet": "bar",
+      "description": "Vodka",
+      "subcategory": "Vodka",
+      "variants": [
+        {
+          "label": "30 ml",
+          "price": 79,
+          "diet": "bar"
+        },
+        {
+          "label": "60 ml",
+          "price": 149,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-10.webp"
+    },
+    {
+      "id": "spirits-12",
+      "category": "beer",
+      "name": "Kingfisher Premium",
+      "diet": "bar",
+      "description": "Pack size pending availability.",
+      "subcategory": "Beer",
+      "variants": [
+        {
+          "label": "650 ml bottle",
+          "price": 149,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-12.webp"
+    },
+    {
+      "id": "spirits-13",
+      "category": "beer",
+      "name": "Kingfisher Strong",
+      "diet": "bar",
+      "description": "Pack size pending availability.",
+      "subcategory": "Beer",
+      "variants": [
+        {
+          "label": "650 ml bottle",
+          "price": 159,
+          "diet": "bar"
+        }
+      ],
+      "asset": "assets/images/menu/spirits-13.webp"
+    },
+    {
+      "id": "red-wine",
+      "category": "wine",
+      "name": "Red Wine",
+      "diet": "bar",
+      "description": "On request; brand and price pending.",
+      "subcategory": "Red Wine",
+      "variants": [
+        {
+          "label": "Glass",
+          "price": null,
+          "diet": "bar"
+        },
+        {
+          "label": "Bottle",
+          "price": null,
+          "diet": "bar"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "white-wine",
+      "category": "wine",
+      "name": "White Wine",
+      "diet": "bar",
+      "description": "On request; brand and price pending.",
+      "subcategory": "White Wine",
+      "variants": [
+        {
+          "label": "Glass",
+          "price": null,
+          "diet": "bar"
+        },
+        {
+          "label": "Bottle",
+          "price": null,
+          "diet": "bar"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "combo-desi",
+      "category": "combos",
+      "name": "Desi Meal",
+      "diet": "veg",
+      "description": "Half Litti Chokha + regular lime water.",
+      "subcategory": "Food Combos",
+      "variants": [
+        {
+          "label": "Combo",
+          "price": 109,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "combo-chicken",
+      "category": "combos",
+      "name": "Chicken Meal",
+      "diet": "nonveg",
+      "description": "Half Chicken Curry + 2 plain rotis.",
+      "subcategory": "Food Combos",
+      "variants": [
+        {
+          "label": "Combo",
+          "price": 139,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "combo-chinese",
+      "category": "combos",
+      "name": "Chinese Meal",
+      "diet": "nonveg",
+      "description": "Half Chicken Fried Rice + half Chilli Chicken Dry.",
+      "subcategory": "Food Combos",
+      "variants": [
+        {
+          "label": "Combo",
+          "price": 189,
+          "diet": "nonveg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "combo-veg",
+      "category": "combos",
+      "name": "Veg Meal",
+      "diet": "veg",
+      "description": "Half Paneer Masala + 2 plain rotis.",
+      "subcategory": "Food Combos",
+      "variants": [
+        {
+          "label": "Combo",
+          "price": 129,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "combo-evening",
+      "category": "combos",
+      "name": "Evening Snacks",
+      "diet": "veg",
+      "description": "Small Fries + regular Virgin Mojito.",
+      "subcategory": "Food Combos",
+      "variants": [
+        {
+          "label": "Combo",
+          "price": 139,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    },
+    {
+      "id": "combo-chakhna",
+      "category": "combos",
+      "name": "Classic Chakhna",
+      "diet": "veg",
+      "description": "Small Peanuts + small Papad.",
+      "subcategory": "Food Combos",
+      "variants": [
+        {
+          "label": "Combo",
+          "price": 59,
+          "diet": "veg"
+        }
+      ],
+      "asset": null
+    }
+  ]
+}

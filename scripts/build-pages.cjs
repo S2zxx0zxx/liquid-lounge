@@ -5,9 +5,7 @@ const assert = require("node:assert/strict");
 const out = "_site";
 const pages = ["index.html","menu.html","experience.html","drinks.html","gallery.html","events.html","reviews.html","reservation.html","contact.html","faq.html","404.html"];
 const core = [...pages,"CNAME","LICENSE","robots.txt","sitemap.xml","manifest.json","sw.js","assets/css/main.css","assets/js/main.js","config/app.js","assets/images/logo.svg"];
-const manifest = JSON.parse(fs.readFileSync("docs/after6/menu-image-manifest.json","utf8"));
-const menu = manifest.filter(x=>x.reviewPreview).map(x=>x.asset);
-assert.equal(menu.length,60);
+const catalogue = JSON.parse(fs.readFileSync("docs/after6/menu-v2.json","utf8"));const menu = [...new Set([...catalogue.items.map(x=>x.asset).filter(Boolean),...pages.flatMap(p=>[...fs.readFileSync(p,"utf8").matchAll(/assets\/images\/menu\/[\w-]+\.webp/g)].map(m=>m[0]))])];
 const gallery = Array.from({length:7},(_,i)=>"assets/images/gallery-"+(i+1)+".webp");
 const home = fs.readdirSync("assets/images/home").filter(x=>x.endsWith(".webp")).map(x=>"assets/images/home/"+x);
 const files = new Set([...core,...menu,...gallery,...home]);
@@ -22,4 +20,4 @@ for(const file of files){assert(fs.statSync(file).isFile());const dest=path.join
 fs.writeFileSync(path.join(out,".nojekyll"),"");
 assert(!fs.existsSync(path.join(out,"docs")));
 assert(!fs.existsSync(path.join(out,"assets/images/hero-bg.webp")));
-console.log("AFTER 6 release artifact:",files.size+1,"files; 60 menu images, 7 gallery images,",home.length,"home images");
+console.log("AFTER 6 release artifact:",files.size+1,"files; active menu assets, 7 gallery images,",home.length,"home images");

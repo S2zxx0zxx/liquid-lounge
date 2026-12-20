@@ -1,0 +1,1 @@
+Owner-approved Menu V2 source implementation. 35 food/non-alcoholic + 13 core bar + 2 optional wine + 6 proposed combos. Legacy menu archived, not displayed. Reused matching images; missing exact artwork uses neutral brand slot. Prices, recipe costing and licence remain provisional. No merge or POS changes.
